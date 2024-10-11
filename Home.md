@@ -34,6 +34,7 @@
 
 9.**Server Crash**
    - サーバーをクラッシュさせるのは絶対に禁止です。クラッシュさせた場合、**永久BAN**になります
+
 ###Server Addres
  
 サーバーアドレスは **Yuusei0776.feathermc.gg** になります。
